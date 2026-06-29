@@ -1,0 +1,68 @@
+2026-06-27T03:58:57+00:00 ERROR Could not enable webhook for localhost
+2026-06-27T03:58:57+00:00 INFO Trying to create one_cc_address_sync_cron
+2026-06-27T03:58:57+00:00 INFO Failed to create one_cc_address_sync_cron as invalid one cc merchant
+2026-06-27T03:58:57+00:00 INFO Attempting to delete one_cc_address_sync_cron, status: cancelled, message: invalid_1cc_merchant
+2026-06-27T03:58:57+00:00 INFO Deleted one_cc_address_sync_cron  if exists
+2026-06-27T03:58:57+00:00 INFO updateAddressSyncCronData: status=cancelled, message=invalid_1cc_merchant, cronStatus=deleted
+2026-06-27T03:58:57+00:00 INFO updateAddressSyncCronData:530 - Updating option: ONE_CC_ADDRESS_SYNC_CRON_HOOK
+2026-06-27T03:58:57+00:00 INFO updateAddressSyncCronData:532 -  Successfully Updated Option: ONE_CC_ADDRESS_SYNC_CRON_HOOK
+2026-06-27T03:58:57+00:00 INFO create one_cc_plugin_sync_cron successful
+2026-06-27T04:05:56+00:00 INFO Called process_payment with params order_id 8494
+2026-06-27T04:05:56+00:00 INFO Set transient with key razorpay_wc_order_id params order_id 8494
+2026-06-27T04:06:02+00:00 INFO getRazorpayPaymentParams 8494
+2026-06-27T04:06:02+00:00 INFO createOrGetRazorpayOrderId 8494 and is1ccCheckout is set to no
+2026-06-27T04:06:02+00:00 INFO Called createOrGetRazorpayOrderId with params orderId 8494 and is_magic_checkout_order is set to no
+2026-06-27T04:06:02+00:00 INFO razorpayOrderId  | sessionKey razorpay_order_id8494
+2026-06-27T04:06:02+00:00 INFO Called createRazorpayOrderId with params orderId 8494 and sessionKey razorpay_order_id8494
+2026-06-27T04:06:02+00:00 INFO Called getOrderCreationData with params orderId 8494
+2026-06-27T04:06:02+00:00 INFO Called getOrderCreationData with params orderId 8494 and is1ccOrder is set to no
+2026-06-27T04:06:02+00:00 INFO For order 8494
+2026-06-27T04:06:02+00:00 INFO {"receipt":"8494","amount":392000,"currency":"INR","payment_capture":1,"app_offer":0,"notes":{"woocommerce_order_id":"8494","woocommerce_order_number":"8494"}}
+2026-06-27T04:06:02+00:00 INFO Meta data saved for Order ID 8494 with key razorpay_order_id8494 and value order_T6W98qPn3BjPET.
+2026-06-27T04:06:02+00:00 INFO For order session key razorpay_order_id8494
+2026-06-27T04:06:25+00:00 INFO Called check_razorpay_response: wc_order_iR2REG8MK9y5p and POST data is {"razorpay_payment_id":"","razorpay_signature":"","razorpay_wc_form_submit":"1"}
+2026-06-27T04:06:25+00:00 INFO HPOS is enabled and order status: pending
+2026-06-27T04:06:25+00:00 INFO Get order id in check_razorpay_response: orderId 8494
+2026-06-27T04:06:25+00:00 INFO handleErrorCase
+2026-06-27T04:06:25+00:00 INFO getErrorMessage orderId: 8494
+2026-06-27T04:06:25+00:00 INFO returning An error occured. Please contact administrator for assistance
+2026-06-27T04:06:25+00:00 INFO updateOrder orderId: 8494 , razorpayPaymentId:  , success: 
+2026-06-27T04:06:30+00:00 INFO Woocommerce orderId: 8494 processed through callback
+2026-06-27T04:22:37+00:00 INFO Called process_payment with params order_id 8494
+2026-06-27T04:22:37+00:00 INFO Set transient with key razorpay_wc_order_id params order_id 8494
+2026-06-27T04:22:43+00:00 INFO getRazorpayPaymentParams 8494
+2026-06-27T04:22:43+00:00 INFO createOrGetRazorpayOrderId 8494 and is1ccCheckout is set to no
+2026-06-27T04:22:43+00:00 INFO Called createOrGetRazorpayOrderId with params orderId 8494 and is_magic_checkout_order is set to no
+2026-06-27T04:22:43+00:00 INFO razorpayOrderId order_T6W98qPn3BjPET | sessionKey razorpay_order_id8494
+2026-06-27T04:22:43+00:00 INFO Called verifyOrderAmount with params orderId 8494 and rzporderId order_T6W98qPn3BjPET
+2026-06-27T04:22:43+00:00 INFO Called getOrderCreationData with params orderId 8494
+2026-06-27T04:22:43+00:00 INFO Called getOrderCreationData with params orderId 8494 and is1ccOrder is set to no
+2026-06-27T04:23:57+00:00 INFO Called check_razorpay_response: wc_order_iR2REG8MK9y5p and POST data is {"razorpay_payment_id":"pay_T6WRYajKp2H2NH","razorpay_signature":"77ace56a2869369501fcc809fa62ef0b19770ab56d94c5a02aa4555510a57689","razorpay_wc_form_submit":"1"}
+2026-06-27T04:23:57+00:00 INFO HPOS is enabled and order status: failed
+2026-06-27T04:23:57+00:00 INFO Get order id in check_razorpay_response: orderId 8494
+2026-06-27T04:23:57+00:00 INFO verifySignature orderId: 8494
+2026-06-27T04:23:57+00:00 INFO verifySignature attr
+2026-06-27T04:23:57+00:00 INFO {"razorpay_payment_id":"pay_T6WRYajKp2H2NH","razorpay_signature":"77ace56a2869369501fcc809fa62ef0b19770ab56d94c5a02aa4555510a57689","razorpay_order_id":"order_T6W98qPn3BjPET"}
+2026-06-27T04:23:57+00:00 INFO updateOrder orderId: 8494 , razorpayPaymentId: pay_T6WRYajKp2H2NH , success: 1
+2026-06-27T04:23:57+00:00 INFO Order details check initiated step 1 for the orderId: 8494
+2026-06-27T04:24:03+00:00 INFO Woocommerce orderId: 8494 processed through callback
+2026-06-27T04:56:48+00:00 INFO Called process_payment with params order_id 8495
+2026-06-27T04:56:48+00:00 INFO Set transient with key razorpay_wc_order_id params order_id 8495
+2026-06-27T04:56:53+00:00 INFO getRazorpayPaymentParams 8495
+2026-06-27T04:56:53+00:00 INFO createOrGetRazorpayOrderId 8495 and is1ccCheckout is set to no
+2026-06-27T04:56:53+00:00 INFO Called createOrGetRazorpayOrderId with params orderId 8495 and is_magic_checkout_order is set to no
+2026-06-27T04:56:53+00:00 INFO razorpayOrderId  | sessionKey razorpay_order_id8495
+2026-06-27T04:56:53+00:00 INFO Called createRazorpayOrderId with params orderId 8495 and sessionKey razorpay_order_id8495
+2026-06-27T04:56:53+00:00 INFO Called getOrderCreationData with params orderId 8495
+2026-06-27T04:56:53+00:00 INFO Called getOrderCreationData with params orderId 8495 and is1ccOrder is set to no
+2026-06-27T04:56:53+00:00 INFO For order 8495
+2026-06-27T04:56:54+00:00 INFO {"receipt":"8495","amount":35000,"currency":"INR","payment_capture":1,"app_offer":0,"notes":{"woocommerce_order_id":"8495","woocommerce_order_number":"8495"}}
+2026-06-27T04:56:54+00:00 INFO Meta data saved for Order ID 8495 with key razorpay_order_id8495 and value order_T6X0s14sqdutgQ.
+2026-06-27T04:56:54+00:00 INFO For order session key razorpay_order_id8495
+2026-06-27T05:02:12+00:00 INFO getRazorpayPaymentParams 8495
+2026-06-27T05:02:12+00:00 INFO createOrGetRazorpayOrderId 8495 and is1ccCheckout is set to no
+2026-06-27T05:02:12+00:00 INFO Called createOrGetRazorpayOrderId with params orderId 8495 and is_magic_checkout_order is set to no
+2026-06-27T05:02:12+00:00 INFO razorpayOrderId order_T6X0s14sqdutgQ | sessionKey razorpay_order_id8495
+2026-06-27T05:02:12+00:00 INFO Called verifyOrderAmount with params orderId 8495 and rzporderId order_T6X0s14sqdutgQ
+2026-06-27T05:02:12+00:00 INFO Called getOrderCreationData with params orderId 8495
+2026-06-27T05:02:12+00:00 INFO Called getOrderCreationData with params orderId 8495 and is1ccOrder is set to no
